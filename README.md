@@ -1,8 +1,8 @@
 ### **Hi 👋, I'm Muhammad Aidil Iskandar**
 
-- 📔 All of my projects are available at [https://aidiliskandar.com](https://aidiliskandar.com)
+- 📔 All of my projects are available at [https://aidiliskandar.space](https://aidiliskandar.space)
 
-- 📝 I regularly write articles on [https://aidiliskandar.com](https://aidiliskandar.com)
+- 📝 I regularly write articles on [https://aidiliskandar.space](https://aidiliskandar.space)
 
 - 📫 Reach me at **aidiliskandar63@gmail.com**
 

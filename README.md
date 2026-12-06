@@ -2,6 +2,4 @@
 
 - 📔 All of my projects are available at [https://aidiliskandar.com](https://aidiliskandar.com)
 
-- 📝 I regularly write articles on [https://aidiliskandar.com/article/](https://aidiliskandar.com/article/) & [https://medium.com/@thisisaidil](https://medium.com/@thisisaidil)
-
-- 📫 Reach me at **aidiliskandar63@gmail.com**
+- 📝 I regularly write on [https://aidiliskandar.com/article/](https://aidiliskandar.com/article/) & [https://medium.com/@thisisaidil](https://medium.com/@thisisaidil)
